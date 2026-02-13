@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div class="background-hearts"></div>
+
+    <!-- Screen 1: Sweet Welcome -->
+    <div id="screen-1" class="screen active">
+        <div class="content">
+            <h1>Hey… Someone has something special to ask you 👀💌</h1>
+            <button class="btn primary-btn" onclick="nextScreen(2)">Open the Surprise</button>
+        </div>
+    </div>
+
+    <!-- Screen 2: Cute Message -->
+    <div id="screen-2" class="screen hidden">
+        <div class="card">
+            <p>Out of all the people in the world, my WiFi connected best with you ❤️</p>
+            <p>So I have one important question…</p>
+            <button class="btn secondary-btn" onclick="nextScreen(3)">See the Question 😳</button>
+        </div>
+    </div>
+
+    <!-- Screen 3: The Big Question -->
+    <div id="screen-3" class="screen hidden">
+        <div class="content">
+            <h1 class="big-question">💖 Will You Be My Valentine? 💖</h1>
+            <div class="buttons">
+                <button class="btn yes-btn" onclick="nextScreen(4)">YES 💕</button>
+                <button class="btn no-btn" id="no-btn" onmouseover="moveNoButton()" onclick="moveNoButton()">NO 🙈</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Screen 4: Celebration -->
+    <div id="screen-4" class="screen hidden">
+        <div class="content">
+            <div class="celebration-icon">💖</div>
+            <h1>YAYYY 💖 You just made someone the happiest person today!!</h1>
+            <p>Happy Valentine’s Day 💌</p>
+        </div>
+        <canvas id="confetti-canvas"></canvas>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
